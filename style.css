@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(180, 250, 255);
+   font-size: medium;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   
+}
+
+h1{text-align: center;
+     margin: 05px auto;
+   padding: 05px auto; 
+   
+}
+
+
+h2{text-align:center;
+}
+
+h3{text-align: center;}
+
+
+h4{color: rgb(0, 68, 68);}
+ul{color: rgb(0, 88, 88);}
+ol{color: rgb(0, 88, 88);}
+
+
+
+p{text-align: center;
+}
+
+img{margin: 20px auto;
+display: block;}
